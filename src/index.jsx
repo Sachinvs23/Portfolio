@@ -1,5 +1,5 @@
 import React from 'react'
-import App from './App'
+import App from './App';
 // import reportWebVitals from './reportWebVitals';
 // import '../node_modules/normalize.css'
 import "normalize.css"

@@ -72,11 +72,17 @@ const AboutPage = () => {
             <img src={astronaut} alt="spaceman" />
         </Spaceman>    
         <Main>
-        Experienced in Front - End Web development, skills using JavaScript, ReactJs, Redux, and
-TypeScript.
+        I’m a Frontend Developer with hands-on experience in building dynamic and data-driven
+          applications using React, GraphQL, and .NET. I enjoy transforming complex
+          business requirements into clean, scalable, and interactive user interfaces.
 <br/><br/>
-As I am always keen on learning new things. Coding is all about implementing the same logic using
-different syntax (languages), so I can learn and code on any language.
+I specialize in Bryntum Scheduler & Gantt integrations, GraphQL API
+          consumption, and state management with modern React patterns. I also work on connecting
+          frontend systems with Elasticsearch and backend APIs for real-time data
+          visualization.
+          <br /><br />
+          Passionate about writing clean code, learning continuously, and delivering performant UI
+          experiences that make sense — both technically and visually.
         </Main>
 
         <BigTitle text="ABOUT" top="10%" left="5%" />

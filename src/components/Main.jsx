@@ -163,7 +163,7 @@ const Main = () => {
                     Say hi..
                 </motion.h2>
             </Contact>
-            <BLOG target="_blank" href="https://firebasestorage.googleapis.com/v0/b/sachin-vs-portfolio.appspot.com/o/Sachin%20VS_Senior%20Systems%20Engineer.pdf?alt=media&token=3ed1aa1d-1430-441c-b303-85f19bca882f">
+            <BLOG target="_blank" href="https://firebasestorage.googleapis.com/v0/b/sachin-vs-portfolio.appspot.com/o/Sachin%20VS%20Resume.pdf?alt=media&token=7b9d992b-bb19-4448-89cd-ccb0244f314b">
                 <motion.h2
                 initial={{
                     y:-200,
