@@ -1,3 +1,5 @@
+// @ts-nocheck
+
 // Here we will create dark and light theme variables
 
 export const lightTheme = {

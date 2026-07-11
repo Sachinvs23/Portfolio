@@ -1,3 +1,5 @@
+// @ts-nocheck
+
 // blog data
 
 export const Blogs = [

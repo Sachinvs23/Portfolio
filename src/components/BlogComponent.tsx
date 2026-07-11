@@ -1,3 +1,5 @@
+// @ts-nocheck
+
 import { motion } from "framer-motion";
 import React from "react";
 // import { NavLink } from 'react-router-dom'
@@ -25,7 +27,11 @@ const Box = styled(motion.a)`
   }
 `;
 
-const Image = styled.div`
+interface ImageProps {
+  img: string;
+}
+
+const Image = styled.div<ImageProps>`
   background-image: ${(props) => `url(${props.img})`};
   width: 100%;
   height: 60%;

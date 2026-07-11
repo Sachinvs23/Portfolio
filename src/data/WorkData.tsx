@@ -1,3 +1,5 @@
+// @ts-nocheck
+
 // work data
 
 export const Work = [

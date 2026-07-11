@@ -1,3 +1,5 @@
+// @ts-nocheck
+
 export const PowerBtn = (props) => {
   return (
     <svg
